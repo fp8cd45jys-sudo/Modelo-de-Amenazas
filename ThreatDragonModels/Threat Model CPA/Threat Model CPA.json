@@ -34,7 +34,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "e6c95fee-3a63-45d5-96e5-f6727f7c3fdb",
+            "id": "7833a3a8-e8ba-4a59-b476-167e950f6317",
             "zIndex": 1,
             "data": {
               "type": "tm.Actor",
@@ -66,7 +66,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "9f3d8aa7-fbc7-4426-b464-71c829f83433",
+            "id": "a06b2058-afd6-4e6b-89f3-5b8fe59bd096",
             "zIndex": 2,
             "data": {
               "type": "tm.Actor",
@@ -77,7 +77,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "2b6918a2-96c0-4cc7-a403-c65f37c08b4f",
+                  "id": "4ac1b5e8-5fd1-4957-96ee-cbb0bc365a51",
                   "title": "AMZ-24 · Negación de una solicitud o acción sin evidencia suficiente",
                   "status": "Open",
                   "severity": "Low",
@@ -111,7 +111,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "b06a57a5-c5a7-4569-b624-200a7226e2f4",
+            "id": "337c3063-b609-46d9-98c7-2102b57d6434",
             "zIndex": 3,
             "data": {
               "type": "tm.Actor",
@@ -122,7 +122,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "bcdafb10-930a-4060-b5f9-f45d401fa556",
+                  "id": "6101c160-94d6-446f-b0b8-f416370f8799",
                   "title": "AMZ-01 · Suplantación de un solicitante autorizado mediante ingeniería social",
                   "status": "Open",
                   "severity": "High",
@@ -134,7 +134,7 @@
                   "number": 2
                 },
                 {
-                  "id": "a7d55de0-acea-4dd4-93e3-387beb88276f",
+                  "id": "6a44eb9b-4fbf-4419-a9d7-36b336a69c4e",
                   "title": "AMZ-05 · Compromiso de un tercero con acceso de confianza",
                   "status": "Open",
                   "severity": "High",
@@ -146,7 +146,7 @@
                   "number": 3
                 },
                 {
-                  "id": "b0a3d516-fcb4-494b-b5fc-743505fe9fb7",
+                  "id": "4d9be16b-ea24-45c9-8cab-514caeec087e",
                   "title": "AMZ-45 · Compromiso de la cadena de suministro tecnológica",
                   "status": "Open",
                   "severity": "Medium",
@@ -177,7 +177,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "571097a4-cd0e-48de-8e48-1c98f874b2b8",
+            "id": "9597f815-a8f9-4ade-ad8c-e444a8264363",
             "zIndex": 4,
             "data": {
               "type": "tm.Process",
@@ -212,7 +212,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "08caf3e9-4cfd-42cb-b4cd-2052417855b6",
+            "id": "6d52dcca-702c-453f-aa51-0bafd768697b",
             "zIndex": 5,
             "data": {
               "type": "tm.Process",
@@ -223,7 +223,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "4a3f93c5-40be-415a-a0b2-885616d4f2fe",
+                  "id": "bea1b6aa-9508-47f4-99c6-b74f38e07ef2",
                   "title": "AMZ-19 · Inyección de datos falsos pero creíbles",
                   "status": "Open",
                   "severity": "Low",
@@ -235,7 +235,7 @@
                   "number": 5
                 },
                 {
-                  "id": "781ea7c2-92d3-4916-9873-d26a42e4712c",
+                  "id": "69e1a1d6-ccc6-42e9-b74c-46d9c2365a8c",
                   "title": "AMZ-25 · Introducción de código malicioso (incluye ransomware)",
                   "status": "Open",
                   "severity": "High",
@@ -247,7 +247,7 @@
                   "number": 6
                 },
                 {
-                  "id": "12574fb5-cd8c-4c5f-999b-7d52101247d5",
+                  "id": "a50462b2-1026-4387-af4c-efbc55e3b87d",
                   "title": "AMZ-10 · Manejo inadecuado de información sensible por usuarios autorizados",
                   "status": "Open",
                   "severity": "Medium",
@@ -267,16 +267,16 @@
           },
           {
             "position": {
-              "x": 540,
-              "y": 330
+              "x": 830,
+              "y": 290
             },
             "size": {
-              "width": 230,
+              "width": 240,
               "height": 80
             },
             "attrs": {
               "text": {
-                "text": "Expediente del proveedor (Excel / PDF firmado) – Microsoft 365"
+                "text": "Expediente del proveedor (Excel / PDF firmado) – Oracle EBS"
               },
               "topLine": {
                 "stroke": "red"
@@ -287,36 +287,36 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "5fb5e0b8-fe52-47a4-b821-f63e138c9cc2",
+            "id": "854f53c6-bf3a-4ce1-a616-9e402d0dcf3d",
             "zIndex": 6,
             "data": {
               "type": "tm.Store",
-              "name": "Expediente del proveedor (Excel / PDF firmado) – Microsoft 365",
-              "description": "Formato interno con justificación, evaluación de acceso a información confidencial, documentación legal y carta de confidencialidad firmada.",
+              "name": "Expediente del proveedor (Excel / PDF firmado) – Oracle EBS",
+              "description": "Formato interno con justificación, evaluación de acceso a información confidencial, documentación legal y carta de confidencialidad firmada; se guarda en Oracle EBS junto con la información del proveedor.",
               "outOfScope": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "e5200c25-b9a5-4571-bf11-5bb4b7b53d02",
+                  "id": "7ae27707-5e51-45c6-823f-5ce2a27c8a75",
                   "title": "AMZ-13 · Acceso que excede la autorización otorgada",
                   "status": "Open",
                   "severity": "Medium",
                   "type": "Elevation of privilege",
-                  "description": "Escenario: Personal sin necesidad consulta los expedientes de proveedores, que contienen datos fiscales y bancarios.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Obtain unauthorized access.\nFuente de amenaza (Tabla D-2): Adversaria – Insider (interno)\nTendencia: Media (FT-02)\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Integrar y enviar expediente\nJustificación: Supuesto: el expediente se guarda en Microsoft 365. El proceso no define quién puede consultarlo.\nObservaciones del diagrama: cruza frontera de confianza No; impacto extendido No; sin control documentado Sí",
-                  "mitigation": "NIST SP 800-53 Rev. 5: AC-3; AC-6; AU-6 – Repositorio de expedientes con permisos por rol y revisión periódica de accesos.",
+                  "description": "Escenario: Personal sin necesidad consulta los expedientes de proveedores, que contienen datos fiscales y bancarios.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Obtain unauthorized access.\nFuente de amenaza (Tabla D-2): Adversaria – Insider (interno)\nTendencia: Media (FT-02)\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Integrar y enviar expediente\nJustificación: El expediente se guarda en Oracle EBS junto con la información del proveedor; el proceso no define qué perfiles de Oracle pueden consultarlo.\nObservaciones del diagrama: cruza frontera de confianza No; impacto extendido No; sin control documentado Sí",
+                  "mitigation": "NIST SP 800-53 Rev. 5: AC-3; AC-6; AU-6 – Permisos por rol en Oracle EBS para consultar expedientes y revisión periódica de accesos.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 8
                 },
                 {
-                  "id": "39ca66ad-6a5f-40a6-925f-bd2240e5d08b",
+                  "id": "bd91fa32-6b51-4ae8-895d-3e734f0f350f",
                   "title": "AMZ-11 · Registro de información sensible en sistemas no autorizados",
                   "status": "Open",
                   "severity": "Medium",
                   "type": "Information disclosure",
-                  "description": "Escenario: Copias del expediente quedan en buzones, descargas o carpetas personales fuera del repositorio autorizado.\nEvento NIST SP 800-30 Rev.1 (Tabla E-3): Spill sensitive information.\nFuente de amenaza (Tabla D-2): No adversaria – Accidental – User (usuario)\nTendencia: Media (FT-02)\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Integrar y enviar expediente\nJustificación: El flujo por correo genera copias del expediente en varios buzones.\nObservaciones del diagrama: cruza frontera de confianza No; impacto extendido No; sin control documentado Sí",
-                  "mitigation": "NIST SP 800-53 Rev. 5: IR-9; AC-4; AT-2 – Compartir enlaces al repositorio en lugar de adjuntos y depurar copias locales.",
+                  "description": "Escenario: Copias del expediente quedan en buzones, descargas o carpetas personales fuera de Oracle EBS, que es el repositorio autorizado.\nEvento NIST SP 800-30 Rev.1 (Tabla E-3): Spill sensitive information.\nFuente de amenaza (Tabla D-2): No adversaria – Accidental – User (usuario)\nTendencia: Media (FT-02)\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Integrar y enviar expediente\nJustificación: El expediente se integra y se envía por correo antes de guardarse en Oracle EBS, lo que deja copias en varios buzones.\nObservaciones del diagrama: cruza frontera de confianza No; impacto extendido No; sin control documentado Sí",
+                  "mitigation": "NIST SP 800-53 Rev. 5: IR-9; AC-4; AT-2 – Cargar el expediente directamente en Oracle EBS y depurar las copias en correo y equipos.",
                   "modelType": "STRIDE",
                   "new": false,
                   "number": 9
@@ -348,7 +348,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab",
+            "id": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de",
             "zIndex": 7,
             "data": {
               "type": "tm.Process",
@@ -359,7 +359,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "814d7c23-ba58-45a1-9d49-ee2f84a20833",
+                  "id": "41065b1d-14f4-45d9-89dc-972aecc828e9",
                   "title": "AMZ-17 · Explotación de vulnerabilidades técnicas",
                   "status": "Open",
                   "severity": "High",
@@ -371,7 +371,7 @@
                   "number": 10
                 },
                 {
-                  "id": "5c3d5e8a-48e9-45c6-b883-adcdeaf3551c",
+                  "id": "7aaa9622-353d-40f9-ba00-cca486870cfb",
                   "title": "AMZ-03 · Adivinación o fuerza bruta de contraseñas",
                   "status": "Open",
                   "severity": "Medium",
@@ -383,7 +383,7 @@
                   "number": 11
                 },
                 {
-                  "id": "503ed842-1f3a-4e2f-91c4-c592a4c2c331",
+                  "id": "387ebc85-11f0-44a0-952a-5f2a915220c4",
                   "title": "AMZ-04 · Uso indebido de cuentas compartidas o genéricas",
                   "status": "Open",
                   "severity": "Medium",
@@ -395,7 +395,7 @@
                   "number": 12
                 },
                 {
-                  "id": "9f5a9096-0457-4152-9532-354b6e8e919e",
+                  "id": "d4373668-fabf-455e-a29b-1417d233bf11",
                   "title": "AMZ-33 · Interrupción de infraestructura de soporte (energía o telecomunicaciones)",
                   "status": "Open",
                   "severity": "Low",
@@ -435,7 +435,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "2b54d1bb-65ad-45bb-a477-8b71d24124a8",
+            "id": "d6b6ad90-1aac-45c9-9248-f19fed09a90c",
             "zIndex": 8,
             "data": {
               "type": "tm.Store",
@@ -446,7 +446,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "cf932f95-f9e5-431c-8437-9aaa73d76be5",
+                  "id": "8a4c1c5c-1795-41fe-bcaa-283878d8a0fc",
                   "title": "AMZ-15 · Persona malintencionada en posición privilegiada",
                   "status": "Open",
                   "severity": "Medium",
@@ -458,7 +458,7 @@
                   "number": 14
                 },
                 {
-                  "id": "3a75cee6-d3c5-4f58-b796-1ffe2afd1da1",
+                  "id": "36a60378-171c-4fcf-b81d-e040354c88a1",
                   "title": "AMZ-12 · Exfiltración de información sensible",
                   "status": "Open",
                   "severity": "Medium",
@@ -470,7 +470,7 @@
                   "number": 15
                 },
                 {
-                  "id": "59ac2744-dc0d-4584-aa4a-a63899265a8d",
+                  "id": "dafda8eb-e939-4616-ac97-12a7c0674a55",
                   "title": "AMZ-31 · Falla de medios de almacenamiento",
                   "status": "Open",
                   "severity": "Low",
@@ -505,7 +505,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "1b0530d9-0a3a-496c-911a-f207bbbb6fb9",
+            "id": "59490183-ff61-43ea-885c-21c504ec3a0f",
             "zIndex": 9,
             "data": {
               "type": "tm.Process",
@@ -540,18 +540,18 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "a60ef020-39a9-4aab-a02d-bc2b49e30d76",
+            "id": "9c4f34ff-bac4-45fd-b5ff-a3502e273e23",
             "zIndex": 10,
             "data": {
               "type": "tm.Process",
               "name": "Actualización, reactivación y evaluación periódica",
-              "description": "Renovación semestral de documentos, sustitución o cambio de razón social (como alta nueva) y evaluación periódica del proveedor desde Oracle; el resultado se entrega para la decisión de continuidad.",
+              "description": "Renovación semestral de documentos, sustitución o cambio de razón social (como alta nueva) y evaluación periódica automática en Oracle, que detona el área de Compras; el resultado se entrega para la decisión de continuidad.",
               "outOfScope": false,
               "reasonOutOfScope": "",
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "78c69f89-90b9-469a-85a4-ab91b8d60b05",
+                  "id": "58d18beb-600a-4319-977f-eeb86b2b4a67",
                   "title": "AMZ-39 · Uso de accesos vigentes de personal dado de baja",
                   "status": "Open",
                   "severity": "Low",
@@ -563,12 +563,12 @@
                   "number": 17
                 },
                 {
-                  "id": "7c380733-d8f5-471a-b44b-67096ff9d250",
+                  "id": "0fb807d1-1c64-44f7-931e-4dbb70535c29",
                   "title": "AMZ-19 · Inyección de datos falsos pero creíbles",
                   "status": "Open",
                   "severity": "Low",
                   "type": "Tampering",
-                  "description": "Escenario: El proveedor responde la evaluación declarando controles o niveles de servicio que no tiene, y la evaluación lo aprueba.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Cause integrity loss by injecting false but believable data into organizational information systems.\nFuente de amenaza (Tabla D-2): Adversaria – Insider (interno)\nTendencia: Baja\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Responder evaluación; Entregar resultado\nJustificación: La evaluación es automática desde Oracle (pendiente de confirmar); el proceso no indica si se pide evidencia.\nObservaciones del diagrama: cruza frontera de confianza Sí; impacto extendido No; sin control documentado Sí",
+                  "description": "Escenario: El proveedor responde la evaluación declarando controles o niveles de servicio que no tiene, y la evaluación lo aprueba.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Cause integrity loss by injecting false but believable data into organizational information systems.\nFuente de amenaza (Tabla D-2): Adversaria – Insider (interno)\nTendencia: Baja\nActividad del proceso: 4.2.5 Gestión de proveedores de TI – Responder evaluación; Entregar resultado\nJustificación: La evaluación es automática en Oracle y la detona Compras; el proceso no indica si se pide evidencia de lo que el proveedor declara.\nObservaciones del diagrama: cruza frontera de confianza Sí; impacto extendido No; sin control documentado Sí",
                   "mitigation": "NIST SP 800-53 Rev. 5: SI-7; SI-10; AU-6 – Solicitar evidencia de los controles declarados en proveedores con acceso a información confidencial.",
                   "modelType": "STRIDE",
                   "new": false,
@@ -597,7 +597,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "17c657b8-66aa-4405-bd52-a2ec481f8006",
+            "id": "04f6581c-5ccb-49c8-b01c-1f746243dbe4",
             "zIndex": 11,
             "data": {
               "type": "tm.Process",
@@ -632,7 +632,7 @@
             "height": 100,
             "zIndex": 12,
             "connector": "smooth",
-            "id": "521f4802-28cd-4cdf-8a51-249a780e0bf1",
+            "id": "d786e2dd-767a-4fcf-8a34-4d061e55b624",
             "labels": [
               {
                 "position": 0.5,
@@ -644,10 +644,10 @@
               }
             ],
             "source": {
-              "cell": "e6c95fee-3a63-45d5-96e5-f6727f7c3fdb"
+              "cell": "7833a3a8-e8ba-4a59-b476-167e950f6317"
             },
             "target": {
-              "cell": "571097a4-cd0e-48de-8e48-1c98f874b2b8"
+              "cell": "9597f815-a8f9-4ade-ad8c-e444a8264363"
             },
             "vertices": [],
             "data": {
@@ -683,7 +683,7 @@
             "height": 100,
             "zIndex": 13,
             "connector": "smooth",
-            "id": "22feadaa-f4b0-4d49-ac0e-af4ecc0a9302",
+            "id": "107661c7-da21-4530-a925-1e4bbb5834a9",
             "labels": [
               {
                 "position": 0.5,
@@ -695,10 +695,10 @@
               }
             ],
             "source": {
-              "cell": "571097a4-cd0e-48de-8e48-1c98f874b2b8"
+              "cell": "9597f815-a8f9-4ade-ad8c-e444a8264363"
             },
             "target": {
-              "cell": "9f3d8aa7-fbc7-4426-b464-71c829f83433"
+              "cell": "a06b2058-afd6-4e6b-89f3-5b8fe59bd096"
             },
             "vertices": [],
             "data": {
@@ -734,7 +734,7 @@
             "height": 100,
             "zIndex": 14,
             "connector": "smooth",
-            "id": "39614691-e636-464e-adae-d9eeb9e0d39e",
+            "id": "326bd806-8178-40fc-8d12-c82e0375bcfa",
             "labels": [
               {
                 "position": 0.5,
@@ -746,10 +746,10 @@
               }
             ],
             "source": {
-              "cell": "571097a4-cd0e-48de-8e48-1c98f874b2b8"
+              "cell": "9597f815-a8f9-4ade-ad8c-e444a8264363"
             },
             "target": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "vertices": [],
             "data": {
@@ -785,7 +785,7 @@
             "height": 100,
             "zIndex": 15,
             "connector": "smooth",
-            "id": "20afc2a2-eea4-49b2-bf27-0ff64bb8d6e5",
+            "id": "54ef0d01-bfed-43d5-9992-bbf6d247c960",
             "labels": [
               {
                 "position": 0.5,
@@ -797,10 +797,10 @@
               }
             ],
             "source": {
-              "cell": "b06a57a5-c5a7-4569-b624-200a7226e2f4"
+              "cell": "337c3063-b609-46d9-98c7-2102b57d6434"
             },
             "target": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "vertices": [
               {
@@ -821,7 +821,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "077ef6e7-cbf3-43ce-a794-f4eb162469ee",
+                  "id": "d39e4bf2-3c48-42f8-808c-54a221b2cbc0",
                   "title": "AMZ-02 · Suplantación de remitente o dominio en correo electrónico (phishing)",
                   "status": "Open",
                   "severity": "High",
@@ -854,7 +854,7 @@
             "height": 100,
             "zIndex": 16,
             "connector": "smooth",
-            "id": "9046bf02-a14a-458e-b6ea-107ff7a0d9ef",
+            "id": "e5432be0-399f-43cb-b454-c185b122973d",
             "labels": [
               {
                 "position": 0.5,
@@ -866,10 +866,10 @@
               }
             ],
             "source": {
-              "cell": "b06a57a5-c5a7-4569-b624-200a7226e2f4"
+              "cell": "337c3063-b609-46d9-98c7-2102b57d6434"
             },
             "target": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "vertices": [],
             "data": {
@@ -905,7 +905,7 @@
             "height": 100,
             "zIndex": 17,
             "connector": "smooth",
-            "id": "b89b36a1-0c05-4c88-a93f-55b1c9b3cbcf",
+            "id": "05c66ca0-3e5d-4506-9785-647a84d6b5b0",
             "labels": [
               {
                 "position": 0.5,
@@ -917,10 +917,10 @@
               }
             ],
             "source": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "target": {
-              "cell": "9f3d8aa7-fbc7-4426-b464-71c829f83433"
+              "cell": "a06b2058-afd6-4e6b-89f3-5b8fe59bd096"
             },
             "vertices": [],
             "data": {
@@ -956,7 +956,7 @@
             "height": 100,
             "zIndex": 18,
             "connector": "smooth",
-            "id": "f83fdb35-1f12-4750-845b-a95d6230030e",
+            "id": "49e56ba6-2d07-490a-86b3-14df9ffa8228",
             "labels": [
               {
                 "position": 0.5,
@@ -968,10 +968,10 @@
               }
             ],
             "source": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "target": {
-              "cell": "5fb5e0b8-fe52-47a4-b821-f63e138c9cc2"
+              "cell": "854f53c6-bf3a-4ce1-a616-9e402d0dcf3d"
             },
             "vertices": [],
             "data": {
@@ -1007,7 +1007,7 @@
             "height": 100,
             "zIndex": 19,
             "connector": "smooth",
-            "id": "f3478c87-83cf-4c41-b511-9c65a6e173ca",
+            "id": "734dd642-fd75-42e9-b24d-5d996cd00718",
             "labels": [
               {
                 "position": 0.5,
@@ -1019,10 +1019,10 @@
               }
             ],
             "source": {
-              "cell": "08caf3e9-4cfd-42cb-b4cd-2052417855b6"
+              "cell": "6d52dcca-702c-453f-aa51-0bafd768697b"
             },
             "target": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "vertices": [],
             "data": {
@@ -1038,7 +1038,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "8961808b-208e-4f32-9380-5cc521ce1d55",
+                  "id": "00f29580-26d8-4755-8449-f19fd22cf3be",
                   "title": "AMZ-02 · Suplantación de remitente o dominio en correo electrónico (phishing)",
                   "status": "Open",
                   "severity": "High",
@@ -1071,7 +1071,7 @@
             "height": 100,
             "zIndex": 20,
             "connector": "smooth",
-            "id": "db9abe41-fa1c-48f9-bace-edc3379d2594",
+            "id": "552c5731-50f1-48d9-b5c2-6eb04a736678",
             "labels": [
               {
                 "position": 0.5,
@@ -1083,10 +1083,10 @@
               }
             ],
             "source": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "target": {
-              "cell": "b06a57a5-c5a7-4569-b624-200a7226e2f4"
+              "cell": "337c3063-b609-46d9-98c7-2102b57d6434"
             },
             "vertices": [],
             "data": {
@@ -1102,7 +1102,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "4168e4d7-3e84-4ee5-9e0a-d52412675bad",
+                  "id": "118f0ad3-63b2-4431-bee0-dce3b407dced",
                   "title": "AMZ-08 · Intercepción de comunicaciones sin cifrado o con cifrado débil",
                   "status": "Open",
                   "severity": "Low",
@@ -1135,7 +1135,7 @@
             "height": 100,
             "zIndex": 21,
             "connector": "smooth",
-            "id": "6b3a747b-8243-4c91-ba7e-2617acfec41b",
+            "id": "7383c7bb-fccb-49a0-b775-9e448efb39a4",
             "labels": [
               {
                 "position": 0.5,
@@ -1147,10 +1147,10 @@
               }
             ],
             "source": {
-              "cell": "b06a57a5-c5a7-4569-b624-200a7226e2f4"
+              "cell": "337c3063-b609-46d9-98c7-2102b57d6434"
             },
             "target": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "vertices": [],
             "data": {
@@ -1166,7 +1166,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "90dd0947-6198-457f-9854-cdb9ec3bc1ed",
+                  "id": "5e6aed60-c8ed-43a6-b396-ad2a638762b0",
                   "title": "AMZ-25 · Introducción de código malicioso (incluye ransomware)",
                   "status": "Open",
                   "severity": "High",
@@ -1199,7 +1199,7 @@
             "height": 100,
             "zIndex": 22,
             "connector": "smooth",
-            "id": "7100ecbd-6d69-47f1-8524-89a45a5e1b1d",
+            "id": "70a27645-3489-413e-8995-dc42497fdc74",
             "labels": [
               {
                 "position": 0.5,
@@ -1211,10 +1211,10 @@
               }
             ],
             "source": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "target": {
-              "cell": "2b54d1bb-65ad-45bb-a477-8b71d24124a8"
+              "cell": "d6b6ad90-1aac-45c9-9248-f19fed09a90c"
             },
             "vertices": [],
             "data": {
@@ -1250,7 +1250,7 @@
             "height": 100,
             "zIndex": 23,
             "connector": "smooth",
-            "id": "cfa69869-76b2-43f5-a017-5b270b4d8301",
+            "id": "f2dab69b-e76a-42d9-9525-029662f2c8df",
             "labels": [
               {
                 "position": 0.5,
@@ -1262,10 +1262,10 @@
               }
             ],
             "source": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "target": {
-              "cell": "1b0530d9-0a3a-496c-911a-f207bbbb6fb9"
+              "cell": "59490183-ff61-43ea-885c-21c504ec3a0f"
             },
             "vertices": [],
             "data": {
@@ -1301,7 +1301,7 @@
             "height": 100,
             "zIndex": 24,
             "connector": "smooth",
-            "id": "afc7f7ba-761b-4a53-93e6-183527a20eec",
+            "id": "05ca81a4-f5ce-46f7-ad66-932712c07f2e",
             "labels": [
               {
                 "position": 0.5,
@@ -1313,10 +1313,10 @@
               }
             ],
             "source": {
-              "cell": "1b0530d9-0a3a-496c-911a-f207bbbb6fb9"
+              "cell": "59490183-ff61-43ea-885c-21c504ec3a0f"
             },
             "target": {
-              "cell": "b06a57a5-c5a7-4569-b624-200a7226e2f4"
+              "cell": "337c3063-b609-46d9-98c7-2102b57d6434"
             },
             "vertices": [],
             "data": {
@@ -1332,7 +1332,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "5cbffd73-75cc-4a6f-a86c-2aa12448dabb",
+                  "id": "99222cd3-a674-4a5b-9289-07e467a3da39",
                   "title": "AMZ-01 · Suplantación de un solicitante autorizado mediante ingeniería social",
                   "status": "Open",
                   "severity": "High",
@@ -1365,7 +1365,7 @@
             "height": 100,
             "zIndex": 25,
             "connector": "smooth",
-            "id": "a379f8f4-d720-4220-a810-9b2934ca501c",
+            "id": "ed9fb891-df06-4fce-97b1-81c0dd639a28",
             "labels": [
               {
                 "position": 0.5,
@@ -1377,10 +1377,10 @@
               }
             ],
             "source": {
-              "cell": "1b0530d9-0a3a-496c-911a-f207bbbb6fb9"
+              "cell": "59490183-ff61-43ea-885c-21c504ec3a0f"
             },
             "target": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "vertices": [],
             "data": {
@@ -1416,7 +1416,7 @@
             "height": 100,
             "zIndex": 26,
             "connector": "smooth",
-            "id": "64f08d24-51c2-4390-9562-28fabb719d8c",
+            "id": "8c71b492-828e-4542-83f4-1c0d8bceb2bd",
             "labels": [
               {
                 "position": 0.5,
@@ -1428,10 +1428,10 @@
               }
             ],
             "source": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "target": {
-              "cell": "e6c95fee-3a63-45d5-96e5-f6727f7c3fdb"
+              "cell": "7833a3a8-e8ba-4a59-b476-167e950f6317"
             },
             "vertices": [
               {
@@ -1472,7 +1472,7 @@
             "height": 100,
             "zIndex": 27,
             "connector": "smooth",
-            "id": "27743cce-9a0f-42e9-bc84-4642319ad6cf",
+            "id": "93917f08-0b06-4b7a-bce3-525d8669b6fe",
             "labels": [
               {
                 "position": 0.5,
@@ -1484,10 +1484,10 @@
               }
             ],
             "source": {
-              "cell": "e6c95fee-3a63-45d5-96e5-f6727f7c3fdb"
+              "cell": "7833a3a8-e8ba-4a59-b476-167e950f6317"
             },
             "target": {
-              "cell": "a60ef020-39a9-4aab-a02d-bc2b49e30d76"
+              "cell": "9c4f34ff-bac4-45fd-b5ff-a3502e273e23"
             },
             "vertices": [],
             "data": {
@@ -1523,7 +1523,7 @@
             "height": 100,
             "zIndex": 28,
             "connector": "smooth",
-            "id": "ccb7d768-bf83-49c6-b9f7-1e621fbd310b",
+            "id": "d2b28b8c-3025-4988-86e6-42b4af9479e3",
             "labels": [
               {
                 "position": 0.5,
@@ -1535,16 +1535,16 @@
               }
             ],
             "source": {
-              "cell": "a60ef020-39a9-4aab-a02d-bc2b49e30d76"
+              "cell": "9c4f34ff-bac4-45fd-b5ff-a3502e273e23"
             },
             "target": {
-              "cell": "76e5ab9f-9a1b-4358-b671-2e07f1fb0dab"
+              "cell": "5b2d0e1f-fc6d-4090-b262-a6c84c36c4de"
             },
             "vertices": [],
             "data": {
               "type": "tm.Flow",
               "name": "1.17 Evaluación y renovación en Oracle",
-              "description": "Envío de la evaluación periódica y re-carga de documentos vencidos.",
+              "description": "Compras detona la evaluación periódica automática en Oracle; el proveedor re-carga los documentos vencidos.",
               "outOfScope": false,
               "reasonOutOfScope": "",
               "protocol": "HTTPS",
@@ -1574,7 +1574,7 @@
             "height": 100,
             "zIndex": 29,
             "connector": "smooth",
-            "id": "6093448d-12bb-429c-af80-b52206245417",
+            "id": "ae7aa83e-bdbd-485c-b971-14a58bca3a94",
             "labels": [
               {
                 "position": 0.5,
@@ -1586,10 +1586,10 @@
               }
             ],
             "source": {
-              "cell": "a60ef020-39a9-4aab-a02d-bc2b49e30d76"
+              "cell": "9c4f34ff-bac4-45fd-b5ff-a3502e273e23"
             },
             "target": {
-              "cell": "17c657b8-66aa-4405-bd52-a2ec481f8006"
+              "cell": "04f6581c-5ccb-49c8-b01c-1f746243dbe4"
             },
             "vertices": [],
             "data": {
@@ -1625,7 +1625,7 @@
             "height": 100,
             "zIndex": 30,
             "connector": "smooth",
-            "id": "a7926eed-af50-4d77-aa30-03c9b1cd2e58",
+            "id": "009ce3d2-ea4a-4638-b641-b1d16d64a9c9",
             "labels": [
               {
                 "position": 0.5,
@@ -1672,7 +1672,7 @@
             "height": 100,
             "zIndex": 31,
             "connector": "smooth",
-            "id": "a0fac141-c553-47fa-a20b-3f4fef0934ba",
+            "id": "92dabe92-5b9a-413a-8b9d-1ba85ae78cda",
             "labels": [
               {
                 "position": 0.5,
@@ -1730,7 +1730,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "c0a2ee31-ce8d-491e-85dc-607fb394616e",
+            "id": "641fb343-eb75-49f5-9c19-99da495da39c",
             "zIndex": 1,
             "data": {
               "type": "tm.Process",
@@ -1741,7 +1741,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "feec0cb4-3a48-4f46-810e-f0ed94d8e366",
+                  "id": "17de6a93-e33e-4dee-9575-3dfa30ecd0e7",
                   "title": "AMZ-25 · Introducción de código malicioso (incluye ransomware)",
                   "status": "Open",
                   "severity": "High",
@@ -1753,7 +1753,7 @@
                   "number": 24
                 },
                 {
-                  "id": "2c760c47-dc43-466b-a782-64221a304711",
+                  "id": "6ba352aa-51b9-49fd-a240-309b32f5f859",
                   "title": "AMZ-17 · Explotación de vulnerabilidades técnicas",
                   "status": "Open",
                   "severity": "High",
@@ -1790,7 +1790,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "9412e9d8-4a42-4946-bd09-46d1fd98e163",
+            "id": "4fd3279c-ce2f-42e7-aacf-b92c89a9f652",
             "zIndex": 2,
             "data": {
               "type": "tm.Process",
@@ -1801,7 +1801,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "24f21040-f2d8-4cdb-97d6-b208df3424b2",
+                  "id": "d1adceb6-2cbe-4925-8d8a-2357cc6a6928",
                   "title": "AMZ-22 · Debilitamiento deliberado de controles de detección",
                   "status": "Open",
                   "severity": "Low",
@@ -1813,7 +1813,7 @@
                   "number": 26
                 },
                 {
-                  "id": "93f29c5f-749b-47c7-9eb6-9d58df78a293",
+                  "id": "cef37b5a-eb95-43c6-92b7-9d032a2e33ee",
                   "title": "AMZ-35 · Introducción de vulnerabilidades en productos de software",
                   "status": "Open",
                   "severity": "Medium",
@@ -1825,7 +1825,7 @@
                   "number": 27
                 },
                 {
-                  "id": "f73e4b32-ef5c-465c-a8cd-f1fb497fcdfb",
+                  "id": "3db6d29f-936e-4480-9f4f-3eec29a7f947",
                   "title": "AMZ-30 · Agotamiento de recursos",
                   "status": "Open",
                   "severity": "Low",
@@ -1865,7 +1865,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "c7cd6c59-5e8d-4110-b64a-d661f59a1de5",
+            "id": "bef45977-c9d5-4476-81ea-f770b215a710",
             "zIndex": 3,
             "data": {
               "type": "tm.Store",
@@ -1876,7 +1876,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "9d26e9b7-d43e-40c0-b018-197e70371a7a",
+                  "id": "03fe57b1-cecd-4ad1-99ed-5450d4c54412",
                   "title": "AMZ-23 · Eliminación o alteración de bitácoras y evidencias",
                   "status": "Open",
                   "severity": "Low",
@@ -1888,7 +1888,7 @@
                   "number": 29
                 },
                 {
-                  "id": "d3153dc0-ee62-4c05-a93a-aaea499f2290",
+                  "id": "ff34d146-aec7-4895-a151-ed47ebf70788",
                   "title": "AMZ-31 · Falla de medios de almacenamiento",
                   "status": "Open",
                   "severity": "Low",
@@ -1929,7 +1929,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "206ee126-e244-4905-b4e8-00bba096c051",
+            "id": "c55981a9-7786-4fd2-9c33-ce202c3f4846",
             "zIndex": 4,
             "data": {
               "type": "tm.Store",
@@ -1940,7 +1940,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "28d4bc08-5ceb-4c01-8ef8-088e0d024f31",
+                  "id": "3622e6e6-21eb-4ce1-b7e1-c0ca19e9b1e8",
                   "title": "AMZ-04 · Uso indebido de cuentas compartidas o genéricas",
                   "status": "Open",
                   "severity": "Medium",
@@ -1952,7 +1952,7 @@
                   "number": 31
                 },
                 {
-                  "id": "0491e7c4-a29b-4843-91b0-5537a7cb7782",
+                  "id": "1fc1a916-e73b-4426-be92-6068bb40c653",
                   "title": "AMZ-33 · Interrupción de infraestructura de soporte (energía o telecomunicaciones)",
                   "status": "Open",
                   "severity": "Low",
@@ -1990,7 +1990,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "1fb367a8-9135-4b77-9f05-0f3d59236a73",
+            "id": "81fedef7-cf55-4bac-a5f4-0583a236e4c2",
             "zIndex": 5,
             "data": {
               "type": "tm.Process",
@@ -2001,7 +2001,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "66d86af2-a777-466c-ab2d-72b395728ca9",
+                  "id": "609df528-5d9e-468b-aa4f-dbca67343b81",
                   "title": "AMZ-36 · Clasificación o atención errónea de un evento de seguridad",
                   "status": "Open",
                   "severity": "Low",
@@ -2035,7 +2035,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "0b7ea35e-f317-404d-99dc-2a6c5b85005b",
+            "id": "fda520fb-51be-4670-b300-245d2e3a0cdd",
             "zIndex": 6,
             "data": {
               "type": "tm.Actor",
@@ -2067,7 +2067,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "26974084-4fb0-4401-80b4-ef9855c65612",
+            "id": "1261f44f-16ff-4cb8-a969-c6d173c9809e",
             "zIndex": 7,
             "data": {
               "type": "tm.Process",
@@ -2078,7 +2078,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "d3085583-44b2-488a-bb54-1c79d39d4afd",
+                  "id": "93dbc9c6-3868-458d-b232-97c3770aa10d",
                   "title": "AMZ-21 · Cambio erróneo o no autorizado en la configuración",
                   "status": "Open",
                   "severity": "Low",
@@ -2115,7 +2115,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "09340ecd-2f39-4073-87cf-25887473056d",
+            "id": "d1b2d904-4dbb-4a8e-aca6-958ba12f62c8",
             "zIndex": 8,
             "data": {
               "type": "tm.Actor",
@@ -2126,7 +2126,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "73d24541-ce5b-47a9-9227-54b5cf6de754",
+                  "id": "0bbf32ed-648b-43e7-beb2-c20cd1521f51",
                   "title": "AMZ-24 · Negación de una solicitud o acción sin evidencia suficiente",
                   "status": "Open",
                   "severity": "Low",
@@ -2160,7 +2160,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "753b5c01-fc28-41dc-9d32-18790edf3cb2",
+            "id": "f137cec8-6562-46ea-914f-31846056065b",
             "zIndex": 9,
             "data": {
               "type": "tm.Actor",
@@ -2171,7 +2171,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "2a952176-e162-4367-a431-0a844be30f12",
+                  "id": "03810380-14eb-4f3e-8c50-79e169962ad6",
                   "title": "AMZ-05 · Compromiso de un tercero con acceso de confianza",
                   "status": "Open",
                   "severity": "High",
@@ -2205,7 +2205,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "f9600dbc-abc2-4272-b2f2-0cac4623a65b",
+            "id": "3929aab1-83f3-4938-8bd9-1af05cff41a3",
             "zIndex": 10,
             "data": {
               "type": "tm.Process",
@@ -2216,7 +2216,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "8c7d9289-8530-46a7-a02c-e759b9b45d4d",
+                  "id": "5b522f57-96fd-451a-b983-59fba4c6a42a",
                   "title": "AMZ-20 · Corrupción de datos críticos",
                   "status": "Open",
                   "severity": "Low",
@@ -2256,7 +2256,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "6266d5b4-41d2-4b27-a688-97e70dadad2e",
+            "id": "1413eba4-8700-4777-a189-76fac5c32f2c",
             "zIndex": 11,
             "data": {
               "type": "tm.Store",
@@ -2267,7 +2267,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "8f49d510-d011-44c0-815c-a57f610f8f89",
+                  "id": "341983e7-3892-4b14-b395-949ea2b5ee69",
                   "title": "AMZ-25 · Introducción de código malicioso (incluye ransomware)",
                   "status": "Open",
                   "severity": "High",
@@ -2279,7 +2279,7 @@
                   "number": 38
                 },
                 {
-                  "id": "12e367a2-1cb8-4636-bed0-a18fcef0be94",
+                  "id": "966e200f-632e-4561-aea8-75e2b4c1f964",
                   "title": "AMZ-29 · Destrucción de componentes, datos o funciones críticas",
                   "status": "Open",
                   "severity": "Medium",
@@ -2320,7 +2320,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "ae1d62cd-6d0e-437b-b303-17f83b4376b9",
+            "id": "23b477d9-2b34-4a5e-a475-460977ba2055",
             "zIndex": 12,
             "data": {
               "type": "tm.Store",
@@ -2331,7 +2331,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "14b18e99-5689-4350-a67c-571daba1835d",
+                  "id": "93b35749-d284-44a0-80a5-fec4eeb5d787",
                   "title": "AMZ-11 · Registro de información sensible en sistemas no autorizados",
                   "status": "Open",
                   "severity": "Medium",
@@ -2366,7 +2366,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "bee9b571-bd21-4134-a5db-5da79895f5d3",
+            "id": "bcb55e46-ef76-40f7-8202-e873ab2baf93",
             "zIndex": 13,
             "data": {
               "type": "tm.Process",
@@ -2401,7 +2401,7 @@
             "height": 100,
             "zIndex": 14,
             "connector": "smooth",
-            "id": "5baf65a3-abd5-4c96-837c-04fe4f4f14d0",
+            "id": "a21f088a-5067-4b69-960b-a0d485a95f6e",
             "labels": [
               {
                 "position": 0.5,
@@ -2413,10 +2413,10 @@
               }
             ],
             "source": {
-              "cell": "c0a2ee31-ce8d-491e-85dc-607fb394616e"
+              "cell": "641fb343-eb75-49f5-9c19-99da495da39c"
             },
             "target": {
-              "cell": "9412e9d8-4a42-4946-bd09-46d1fd98e163"
+              "cell": "4fd3279c-ce2f-42e7-aacf-b92c89a9f652"
             },
             "vertices": [],
             "data": {
@@ -2452,7 +2452,7 @@
             "height": 100,
             "zIndex": 15,
             "connector": "smooth",
-            "id": "9a21363e-1eca-44f3-9bed-8bd5994cc4a4",
+            "id": "46c6cd7a-0053-4142-a551-2b33f0c7c3dc",
             "labels": [
               {
                 "position": 0.5,
@@ -2464,10 +2464,10 @@
               }
             ],
             "source": {
-              "cell": "9412e9d8-4a42-4946-bd09-46d1fd98e163"
+              "cell": "4fd3279c-ce2f-42e7-aacf-b92c89a9f652"
             },
             "target": {
-              "cell": "c7cd6c59-5e8d-4110-b64a-d661f59a1de5"
+              "cell": "bef45977-c9d5-4476-81ea-f770b215a710"
             },
             "vertices": [],
             "data": {
@@ -2503,7 +2503,7 @@
             "height": 100,
             "zIndex": 16,
             "connector": "smooth",
-            "id": "f0206b94-02b8-4817-9f66-2a4f7d339bc3",
+            "id": "3c69528e-a88f-480c-a54d-296096d6c496",
             "labels": [
               {
                 "position": 0.5,
@@ -2515,10 +2515,10 @@
               }
             ],
             "source": {
-              "cell": "9412e9d8-4a42-4946-bd09-46d1fd98e163"
+              "cell": "4fd3279c-ce2f-42e7-aacf-b92c89a9f652"
             },
             "target": {
-              "cell": "206ee126-e244-4905-b4e8-00bba096c051"
+              "cell": "c55981a9-7786-4fd2-9c33-ce202c3f4846"
             },
             "vertices": [],
             "data": {
@@ -2554,7 +2554,7 @@
             "height": 100,
             "zIndex": 17,
             "connector": "smooth",
-            "id": "4f22f8bd-5d86-466f-8ae6-cf6740f49e26",
+            "id": "b521b9fc-b152-4f29-baf8-e50ce5680554",
             "labels": [
               {
                 "position": 0.5,
@@ -2566,10 +2566,10 @@
               }
             ],
             "source": {
-              "cell": "206ee126-e244-4905-b4e8-00bba096c051"
+              "cell": "c55981a9-7786-4fd2-9c33-ce202c3f4846"
             },
             "target": {
-              "cell": "1fb367a8-9135-4b77-9f05-0f3d59236a73"
+              "cell": "81fedef7-cf55-4bac-a5f4-0583a236e4c2"
             },
             "vertices": [],
             "data": {
@@ -2605,7 +2605,7 @@
             "height": 100,
             "zIndex": 18,
             "connector": "smooth",
-            "id": "3d014911-b920-47ad-9ada-ed10b1464f65",
+            "id": "53856a7a-2d42-4585-a18b-1d231681126c",
             "labels": [
               {
                 "position": 0.5,
@@ -2617,10 +2617,10 @@
               }
             ],
             "source": {
-              "cell": "c7cd6c59-5e8d-4110-b64a-d661f59a1de5"
+              "cell": "bef45977-c9d5-4476-81ea-f770b215a710"
             },
             "target": {
-              "cell": "1fb367a8-9135-4b77-9f05-0f3d59236a73"
+              "cell": "81fedef7-cf55-4bac-a5f4-0583a236e4c2"
             },
             "vertices": [],
             "data": {
@@ -2656,7 +2656,7 @@
             "height": 100,
             "zIndex": 19,
             "connector": "smooth",
-            "id": "29c3a70d-b460-4aed-9845-e290ec161606",
+            "id": "e697428d-fccf-44c8-89ae-ae3e949f99c8",
             "labels": [
               {
                 "position": 0.5,
@@ -2668,10 +2668,10 @@
               }
             ],
             "source": {
-              "cell": "0b7ea35e-f317-404d-99dc-2a6c5b85005b"
+              "cell": "fda520fb-51be-4670-b300-245d2e3a0cdd"
             },
             "target": {
-              "cell": "1fb367a8-9135-4b77-9f05-0f3d59236a73"
+              "cell": "81fedef7-cf55-4bac-a5f4-0583a236e4c2"
             },
             "vertices": [],
             "data": {
@@ -2707,7 +2707,7 @@
             "height": 100,
             "zIndex": 20,
             "connector": "smooth",
-            "id": "ca5cf914-4d0c-4c50-9476-4098ca9d7e84",
+            "id": "251a3a4a-3e69-4fc1-8ee0-ffa03b7b4023",
             "labels": [
               {
                 "position": 0.5,
@@ -2719,10 +2719,10 @@
               }
             ],
             "source": {
-              "cell": "1fb367a8-9135-4b77-9f05-0f3d59236a73"
+              "cell": "81fedef7-cf55-4bac-a5f4-0583a236e4c2"
             },
             "target": {
-              "cell": "26974084-4fb0-4401-80b4-ef9855c65612"
+              "cell": "1261f44f-16ff-4cb8-a969-c6d173c9809e"
             },
             "vertices": [],
             "data": {
@@ -2758,7 +2758,7 @@
             "height": 100,
             "zIndex": 21,
             "connector": "smooth",
-            "id": "88e14a87-8ada-4625-b552-745d1e53d90b",
+            "id": "e78b7cea-9561-4cd3-8ef7-38b7798206d6",
             "labels": [
               {
                 "position": 0.5,
@@ -2770,10 +2770,10 @@
               }
             ],
             "source": {
-              "cell": "26974084-4fb0-4401-80b4-ef9855c65612"
+              "cell": "1261f44f-16ff-4cb8-a969-c6d173c9809e"
             },
             "target": {
-              "cell": "c0a2ee31-ce8d-491e-85dc-607fb394616e"
+              "cell": "641fb343-eb75-49f5-9c19-99da495da39c"
             },
             "vertices": [
               {
@@ -2814,7 +2814,7 @@
             "height": 100,
             "zIndex": 22,
             "connector": "smooth",
-            "id": "2aaf4258-a6b6-4436-b152-a0d54c200a6d",
+            "id": "5001f171-2ac1-47d1-b710-ce7d39581501",
             "labels": [
               {
                 "position": 0.5,
@@ -2826,10 +2826,10 @@
               }
             ],
             "source": {
-              "cell": "1fb367a8-9135-4b77-9f05-0f3d59236a73"
+              "cell": "81fedef7-cf55-4bac-a5f4-0583a236e4c2"
             },
             "target": {
-              "cell": "09340ecd-2f39-4073-87cf-25887473056d"
+              "cell": "d1b2d904-4dbb-4a8e-aca6-958ba12f62c8"
             },
             "vertices": [],
             "data": {
@@ -2865,7 +2865,7 @@
             "height": 100,
             "zIndex": 23,
             "connector": "smooth",
-            "id": "dd0ae058-b383-448a-b8f7-688657d23ab8",
+            "id": "05042a24-41ec-4024-9a16-e031151d4f84",
             "labels": [
               {
                 "position": 0.5,
@@ -2877,10 +2877,10 @@
               }
             ],
             "source": {
-              "cell": "09340ecd-2f39-4073-87cf-25887473056d"
+              "cell": "d1b2d904-4dbb-4a8e-aca6-958ba12f62c8"
             },
             "target": {
-              "cell": "753b5c01-fc28-41dc-9d32-18790edf3cb2"
+              "cell": "f137cec8-6562-46ea-914f-31846056065b"
             },
             "vertices": [],
             "data": {
@@ -2896,7 +2896,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "944c626d-aff8-4225-87c2-469998477733",
+                  "id": "db2dc798-008b-4c80-ae9f-9b413f392119",
                   "title": "AMZ-02 · Suplantación de remitente o dominio en correo electrónico (phishing)",
                   "status": "Open",
                   "severity": "High",
@@ -2929,7 +2929,7 @@
             "height": 100,
             "zIndex": 24,
             "connector": "smooth",
-            "id": "2a03d663-9357-4e93-b479-a84d51131ca4",
+            "id": "13d97071-805d-4b5a-929b-9887a912223e",
             "labels": [
               {
                 "position": 0.5,
@@ -2941,10 +2941,10 @@
               }
             ],
             "source": {
-              "cell": "09340ecd-2f39-4073-87cf-25887473056d"
+              "cell": "d1b2d904-4dbb-4a8e-aca6-958ba12f62c8"
             },
             "target": {
-              "cell": "bee9b571-bd21-4134-a5db-5da79895f5d3"
+              "cell": "bcb55e46-ef76-40f7-8202-e873ab2baf93"
             },
             "vertices": [],
             "data": {
@@ -2980,7 +2980,7 @@
             "height": 100,
             "zIndex": 25,
             "connector": "smooth",
-            "id": "65c61ac3-764e-4dd0-b89a-324105176f30",
+            "id": "7b5e3563-774c-4111-a262-733f4e689ca6",
             "labels": [
               {
                 "position": 0.5,
@@ -2992,10 +2992,10 @@
               }
             ],
             "source": {
-              "cell": "09340ecd-2f39-4073-87cf-25887473056d"
+              "cell": "d1b2d904-4dbb-4a8e-aca6-958ba12f62c8"
             },
             "target": {
-              "cell": "f9600dbc-abc2-4272-b2f2-0cac4623a65b"
+              "cell": "3929aab1-83f3-4938-8bd9-1af05cff41a3"
             },
             "vertices": [],
             "data": {
@@ -3031,7 +3031,7 @@
             "height": 100,
             "zIndex": 26,
             "connector": "smooth",
-            "id": "a3807469-4927-4c52-b171-280203738a56",
+            "id": "4ba7860f-8fa5-4527-b0d5-8dbf16de79e3",
             "labels": [
               {
                 "position": 0.5,
@@ -3043,10 +3043,10 @@
               }
             ],
             "source": {
-              "cell": "6266d5b4-41d2-4b27-a688-97e70dadad2e"
+              "cell": "1413eba4-8700-4777-a189-76fac5c32f2c"
             },
             "target": {
-              "cell": "f9600dbc-abc2-4272-b2f2-0cac4623a65b"
+              "cell": "3929aab1-83f3-4938-8bd9-1af05cff41a3"
             },
             "vertices": [],
             "data": {
@@ -3082,7 +3082,7 @@
             "height": 100,
             "zIndex": 27,
             "connector": "smooth",
-            "id": "6d1bc9be-85d7-4d9c-8a91-1fa4221d62f4",
+            "id": "b3b5baa9-6a95-4beb-9072-eb99fec1cb20",
             "labels": [
               {
                 "position": 0.5,
@@ -3094,10 +3094,10 @@
               }
             ],
             "source": {
-              "cell": "f9600dbc-abc2-4272-b2f2-0cac4623a65b"
+              "cell": "3929aab1-83f3-4938-8bd9-1af05cff41a3"
             },
             "target": {
-              "cell": "c0a2ee31-ce8d-491e-85dc-607fb394616e"
+              "cell": "641fb343-eb75-49f5-9c19-99da495da39c"
             },
             "vertices": [
               {
@@ -3142,7 +3142,7 @@
             "height": 100,
             "zIndex": 28,
             "connector": "smooth",
-            "id": "117a76b5-a44b-4212-a0f6-2aef3804fdc3",
+            "id": "18c440f0-f2f7-4667-b6e1-6107a8afb80a",
             "labels": [
               {
                 "position": 0.5,
@@ -3154,10 +3154,10 @@
               }
             ],
             "source": {
-              "cell": "26974084-4fb0-4401-80b4-ef9855c65612"
+              "cell": "1261f44f-16ff-4cb8-a969-c6d173c9809e"
             },
             "target": {
-              "cell": "ae1d62cd-6d0e-437b-b303-17f83b4376b9"
+              "cell": "23b477d9-2b34-4a5e-a475-460977ba2055"
             },
             "vertices": [],
             "data": {
@@ -3193,7 +3193,7 @@
             "height": 100,
             "zIndex": 29,
             "connector": "smooth",
-            "id": "9547e6b6-5fc9-4b43-b834-a714e0c3dfc5",
+            "id": "3f2efb3c-3bbd-425f-a5d5-2933e3f47f56",
             "labels": [
               {
                 "position": 0.5,
@@ -3205,10 +3205,10 @@
               }
             ],
             "source": {
-              "cell": "f9600dbc-abc2-4272-b2f2-0cac4623a65b"
+              "cell": "3929aab1-83f3-4938-8bd9-1af05cff41a3"
             },
             "target": {
-              "cell": "ae1d62cd-6d0e-437b-b303-17f83b4376b9"
+              "cell": "23b477d9-2b34-4a5e-a475-460977ba2055"
             },
             "vertices": [],
             "data": {
@@ -3244,7 +3244,7 @@
             "height": 100,
             "zIndex": 30,
             "connector": "smooth",
-            "id": "37f2b4f3-0489-4d7c-8317-33cca6a0b9f8",
+            "id": "a4efb6a5-98ff-4ea0-994c-d65d68b9d1aa",
             "labels": [
               {
                 "position": 0.5,
@@ -3291,7 +3291,7 @@
             "height": 100,
             "zIndex": 31,
             "connector": "smooth",
-            "id": "a227444c-297b-42b1-9c85-b372fe5cd2a2",
+            "id": "19a1c87c-a5a7-4dac-be1a-a811ee3421cc",
             "labels": [
               {
                 "position": 0.5,
@@ -3349,7 +3349,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "b94063bd-9e48-4091-9855-6277172cb4bf",
+            "id": "60b566a6-75ea-47f0-bf67-f960dec9234e",
             "zIndex": 1,
             "data": {
               "type": "tm.Actor",
@@ -3360,7 +3360,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "2654c6f2-15aa-491c-8f93-4d3e3cc566e4",
+                  "id": "87483480-7c91-414b-a8f4-bf2130032ec3",
                   "title": "AMZ-01 · Suplantación de un solicitante autorizado mediante ingeniería social",
                   "status": "Open",
                   "severity": "High",
@@ -3394,7 +3394,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "d868b52b-c5d3-4105-b47f-5976fabf3f2e",
+            "id": "c6a2b9b3-798d-42bd-b9e1-eccd9ea92677",
             "zIndex": 2,
             "data": {
               "type": "tm.Process",
@@ -3405,7 +3405,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "4b35d1c3-c864-48af-8196-fc2197efb0f7",
+                  "id": "a0dfbb7d-02a1-4c34-8ad8-374fd566d0eb",
                   "title": "AMZ-33 · Interrupción de infraestructura de soporte (energía o telecomunicaciones)",
                   "status": "Open",
                   "severity": "Low",
@@ -3417,7 +3417,7 @@
                   "number": 43
                 },
                 {
-                  "id": "819cf76d-3d80-4205-b241-4fb8426fc4eb",
+                  "id": "e5c1498c-8265-4ad1-8ed6-4ebd767ff15c",
                   "title": "AMZ-46 · Compromiso del aislamiento en servicios de nube compartida",
                   "status": "Open",
                   "severity": "Low",
@@ -3454,7 +3454,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "5b43ac09-3a41-4793-904f-1ba416a56aa6",
+            "id": "5abdac08-6ec8-4df6-8d05-79857c16c24d",
             "zIndex": 3,
             "data": {
               "type": "tm.Process",
@@ -3465,7 +3465,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "7ea07753-f720-4e0a-a071-148270498395",
+                  "id": "6548f818-20db-43cc-bd7b-46d8eb4aad3e",
                   "title": "AMZ-36 · Clasificación o atención errónea de un evento de seguridad",
                   "status": "Open",
                   "severity": "Low",
@@ -3477,7 +3477,7 @@
                   "number": 45
                 },
                 {
-                  "id": "3a06ce38-7408-4c14-8847-8aeb930a38db",
+                  "id": "de275cdc-9474-4f8b-b3b0-de75fc05f3ac",
                   "title": "AMZ-19 · Inyección de datos falsos pero creíbles",
                   "status": "Open",
                   "severity": "Low",
@@ -3514,7 +3514,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "3675d61c-f667-4d89-b972-d861ac30cbd3",
+            "id": "1ad001de-0fad-4606-b8a4-6e6614f7ed4f",
             "zIndex": 4,
             "data": {
               "type": "tm.Actor",
@@ -3525,7 +3525,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "26203701-a950-42b0-87e0-2c711dcbef82",
+                  "id": "bed71261-0e6d-4814-b406-550f38f2d41f",
                   "title": "AMZ-24 · Negación de una solicitud o acción sin evidencia suficiente",
                   "status": "Open",
                   "severity": "Low",
@@ -3556,7 +3556,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "c6d7fac3-567d-4356-884a-e7491599fb03",
+            "id": "5f6cebf9-d557-4d7a-9e69-9964d577508b",
             "zIndex": 5,
             "data": {
               "type": "tm.Process",
@@ -3591,7 +3591,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c",
+            "id": "8778e446-8a9d-4998-a8c7-cb28726aa9d4",
             "zIndex": 6,
             "data": {
               "type": "tm.Process",
@@ -3602,7 +3602,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "a72ab3ac-50c5-4b7e-b220-d7ab9b15d578",
+                  "id": "90abd531-8394-479d-8aca-79ff695e5250",
                   "title": "AMZ-21 · Cambio erróneo o no autorizado en la configuración",
                   "status": "Open",
                   "severity": "Low",
@@ -3614,7 +3614,7 @@
                   "number": 48
                 },
                 {
-                  "id": "315f5dd4-c8b8-4039-ab6b-a3697b3034be",
+                  "id": "e0b00865-6c14-4f6e-b717-0000d59148ff",
                   "title": "AMZ-35 · Introducción de vulnerabilidades en productos de software",
                   "status": "Open",
                   "severity": "Medium",
@@ -3651,7 +3651,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "378c7463-c8ff-4300-b907-706424257719",
+            "id": "b0180e92-fceb-4892-baae-eafddf6a05cd",
             "zIndex": 7,
             "data": {
               "type": "tm.Actor",
@@ -3662,7 +3662,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "58ff3ba6-86d2-4d9e-91ef-2507ce88eba9",
+                  "id": "58374009-11f1-4afc-bd41-42a0f92713c2",
                   "title": "AMZ-05 · Compromiso de un tercero con acceso de confianza",
                   "status": "Open",
                   "severity": "High",
@@ -3674,7 +3674,7 @@
                   "number": 50
                 },
                 {
-                  "id": "b1ebdfd5-4f9b-4969-8f23-81da6b2b4669",
+                  "id": "39cdfd47-9918-4a87-a35a-a18dc51594d2",
                   "title": "AMZ-39 · Uso de accesos vigentes de personal dado de baja",
                   "status": "Open",
                   "severity": "Low",
@@ -3686,7 +3686,7 @@
                   "number": 51
                 },
                 {
-                  "id": "de6b474e-89bc-4bbd-b254-f2e532304cbe",
+                  "id": "83f8085f-81d8-4a54-98b0-4bb3db141a25",
                   "title": "AMZ-04 · Uso indebido de cuentas compartidas o genéricas",
                   "status": "Open",
                   "severity": "Medium",
@@ -3720,7 +3720,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "f425ffb2-1f1d-41a0-afcc-106232978213",
+            "id": "572e5097-1e29-49fe-9883-899c68d7244f",
             "zIndex": 8,
             "data": {
               "type": "tm.Process",
@@ -3731,7 +3731,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "e8772d6d-ffca-4372-82be-17fbcb4535ed",
+                  "id": "baa58853-1220-4bc7-b4ba-2c4274230624",
                   "title": "AMZ-17 · Explotación de vulnerabilidades técnicas",
                   "status": "Open",
                   "severity": "High",
@@ -3743,7 +3743,7 @@
                   "number": 53
                 },
                 {
-                  "id": "d0b4249d-c8f5-4e75-96fb-2de5b67a7e86",
+                  "id": "824681f4-870c-4b23-b98f-ff29f74f2b27",
                   "title": "AMZ-25 · Introducción de código malicioso (incluye ransomware)",
                   "status": "Open",
                   "severity": "High",
@@ -3755,7 +3755,7 @@
                   "number": 54
                 },
                 {
-                  "id": "9ad3091d-86ca-43f6-ace2-b23a4a2b8a57",
+                  "id": "acc91843-6741-4647-ae30-6e5b8a5e051f",
                   "title": "AMZ-15 · Persona malintencionada en posición privilegiada",
                   "status": "Open",
                   "severity": "Medium",
@@ -3767,7 +3767,7 @@
                   "number": 55
                 },
                 {
-                  "id": "709a44fe-afd9-4e0b-9ff5-ec4635e81ebf",
+                  "id": "9a178635-9ae6-4e3b-b602-63c70cb299ae",
                   "title": "AMZ-31 · Falla de medios de almacenamiento",
                   "status": "Open",
                   "severity": "Low",
@@ -3807,7 +3807,7 @@
             },
             "visible": true,
             "shape": "store",
-            "id": "63ffb40a-7094-436f-8650-85dc69d97a19",
+            "id": "62e422e6-4167-4f96-a492-2a040f4acea4",
             "zIndex": 9,
             "data": {
               "type": "tm.Store",
@@ -3818,7 +3818,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "c6d4cfd8-1479-41ce-8edb-9167cdb98db9",
+                  "id": "b46c8ad5-fa1e-42a1-aad5-481bd8ca07fa",
                   "title": "AMZ-11 · Registro de información sensible en sistemas no autorizados",
                   "status": "Open",
                   "severity": "Medium",
@@ -3830,7 +3830,7 @@
                   "number": 57
                 },
                 {
-                  "id": "30340954-2823-45df-9815-932dff688b3f",
+                  "id": "6d0240fd-cb2e-4f8f-8e03-008f284b431e",
                   "title": "AMZ-23 · Eliminación o alteración de bitácoras y evidencias",
                   "status": "Open",
                   "severity": "Low",
@@ -3842,7 +3842,7 @@
                   "number": 58
                 },
                 {
-                  "id": "8638d810-2f90-47bf-8e5b-185dc4805dab",
+                  "id": "5d3f7a68-abf9-47ec-9e83-9b89b40a7d40",
                   "title": "AMZ-12 · Exfiltración de información sensible",
                   "status": "Open",
                   "severity": "Medium",
@@ -3877,7 +3877,7 @@
             },
             "visible": true,
             "shape": "process",
-            "id": "b4cbe5b4-3a79-444b-9920-53b58f532573",
+            "id": "0895ebc8-3649-480c-9215-e72f42e056f0",
             "zIndex": 10,
             "data": {
               "type": "tm.Process",
@@ -3909,7 +3909,7 @@
             },
             "visible": true,
             "shape": "actor",
-            "id": "54e32675-a243-4042-a0d5-6fff76dd1444",
+            "id": "4d224c30-4c3e-486e-971f-eb3fafca5f00",
             "zIndex": 11,
             "data": {
               "type": "tm.Actor",
@@ -3941,7 +3941,7 @@
             "height": 100,
             "zIndex": 12,
             "connector": "smooth",
-            "id": "48c66897-9e81-4b88-bf1f-16a092867ab6",
+            "id": "8c15301b-baaf-463a-8710-d73ed3334fb1",
             "labels": [
               {
                 "position": 0.5,
@@ -3953,10 +3953,10 @@
               }
             ],
             "source": {
-              "cell": "b94063bd-9e48-4091-9855-6277172cb4bf"
+              "cell": "60b566a6-75ea-47f0-bf67-f960dec9234e"
             },
             "target": {
-              "cell": "d868b52b-c5d3-4105-b47f-5976fabf3f2e"
+              "cell": "c6a2b9b3-798d-42bd-b9e1-eccd9ea92677"
             },
             "vertices": [],
             "data": {
@@ -3972,7 +3972,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "84c42675-190a-4942-a29c-0d52992295cd",
+                  "id": "7c595d62-48ee-4ec5-983b-33a870eadc94",
                   "title": "AMZ-02 · Suplantación de remitente o dominio en correo electrónico (phishing)",
                   "status": "Open",
                   "severity": "High",
@@ -4005,7 +4005,7 @@
             "height": 100,
             "zIndex": 13,
             "connector": "smooth",
-            "id": "3e6ca298-76fc-47a7-a2b0-9e1854ad5f0a",
+            "id": "bb8d1002-cf88-4c16-b21d-b752e87e4e10",
             "labels": [
               {
                 "position": 0.5,
@@ -4017,10 +4017,10 @@
               }
             ],
             "source": {
-              "cell": "b4cbe5b4-3a79-444b-9920-53b58f532573"
+              "cell": "0895ebc8-3649-480c-9215-e72f42e056f0"
             },
             "target": {
-              "cell": "d868b52b-c5d3-4105-b47f-5976fabf3f2e"
+              "cell": "c6a2b9b3-798d-42bd-b9e1-eccd9ea92677"
             },
             "vertices": [],
             "data": {
@@ -4056,7 +4056,7 @@
             "height": 100,
             "zIndex": 14,
             "connector": "smooth",
-            "id": "ba3bc8ad-89d4-4e9f-807b-a7c9505df45f",
+            "id": "054bb75a-3f36-4d99-9857-9e2616bc7d89",
             "labels": [
               {
                 "position": 0.5,
@@ -4068,10 +4068,10 @@
               }
             ],
             "source": {
-              "cell": "d868b52b-c5d3-4105-b47f-5976fabf3f2e"
+              "cell": "c6a2b9b3-798d-42bd-b9e1-eccd9ea92677"
             },
             "target": {
-              "cell": "5b43ac09-3a41-4793-904f-1ba416a56aa6"
+              "cell": "5abdac08-6ec8-4df6-8d05-79857c16c24d"
             },
             "vertices": [],
             "data": {
@@ -4107,7 +4107,7 @@
             "height": 100,
             "zIndex": 15,
             "connector": "smooth",
-            "id": "e7c6e219-e863-42e8-aa76-c81978abb762",
+            "id": "0c9350ea-5bde-4483-a999-897ab78acb97",
             "labels": [
               {
                 "position": 0.5,
@@ -4119,10 +4119,10 @@
               }
             ],
             "source": {
-              "cell": "d868b52b-c5d3-4105-b47f-5976fabf3f2e"
+              "cell": "c6a2b9b3-798d-42bd-b9e1-eccd9ea92677"
             },
             "target": {
-              "cell": "63ffb40a-7094-436f-8650-85dc69d97a19"
+              "cell": "62e422e6-4167-4f96-a492-2a040f4acea4"
             },
             "vertices": [],
             "data": {
@@ -4158,7 +4158,7 @@
             "height": 100,
             "zIndex": 16,
             "connector": "smooth",
-            "id": "cc76e522-03cc-4570-9511-799dc3e64652",
+            "id": "f797950d-3339-4854-940f-8cf1802f8e67",
             "labels": [
               {
                 "position": 0.5,
@@ -4170,10 +4170,10 @@
               }
             ],
             "source": {
-              "cell": "5b43ac09-3a41-4793-904f-1ba416a56aa6"
+              "cell": "5abdac08-6ec8-4df6-8d05-79857c16c24d"
             },
             "target": {
-              "cell": "c6d7fac3-567d-4356-884a-e7491599fb03"
+              "cell": "5f6cebf9-d557-4d7a-9e69-9964d577508b"
             },
             "vertices": [],
             "data": {
@@ -4209,7 +4209,7 @@
             "height": 100,
             "zIndex": 17,
             "connector": "smooth",
-            "id": "67930f7b-7d86-4b7a-acd5-a2c381612b72",
+            "id": "0c97d8e0-e8bb-40b4-8ddd-ca8fa04f4553",
             "labels": [
               {
                 "position": 0.5,
@@ -4221,10 +4221,10 @@
               }
             ],
             "source": {
-              "cell": "c6d7fac3-567d-4356-884a-e7491599fb03"
+              "cell": "5f6cebf9-d557-4d7a-9e69-9964d577508b"
             },
             "target": {
-              "cell": "3675d61c-f667-4d89-b972-d861ac30cbd3"
+              "cell": "1ad001de-0fad-4606-b8a4-6e6614f7ed4f"
             },
             "vertices": [],
             "data": {
@@ -4260,7 +4260,7 @@
             "height": 100,
             "zIndex": 18,
             "connector": "smooth",
-            "id": "f5bb8ce5-caaf-4b0a-a482-f6e868f1da6f",
+            "id": "bf2510e8-2ad8-4002-9579-9d4a6b723b8a",
             "labels": [
               {
                 "position": 0.5,
@@ -4272,10 +4272,10 @@
               }
             ],
             "source": {
-              "cell": "c6d7fac3-567d-4356-884a-e7491599fb03"
+              "cell": "5f6cebf9-d557-4d7a-9e69-9964d577508b"
             },
             "target": {
-              "cell": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c"
+              "cell": "8778e446-8a9d-4998-a8c7-cb28726aa9d4"
             },
             "vertices": [
               {
@@ -4316,7 +4316,7 @@
             "height": 100,
             "zIndex": 19,
             "connector": "smooth",
-            "id": "7b9fb025-8c6c-4e43-b732-1e45ee4f3197",
+            "id": "d20d9ec3-223d-4039-8853-3edc3d922fd6",
             "labels": [
               {
                 "position": 0.5,
@@ -4328,10 +4328,10 @@
               }
             ],
             "source": {
-              "cell": "c6d7fac3-567d-4356-884a-e7491599fb03"
+              "cell": "5f6cebf9-d557-4d7a-9e69-9964d577508b"
             },
             "target": {
-              "cell": "378c7463-c8ff-4300-b907-706424257719"
+              "cell": "b0180e92-fceb-4892-baae-eafddf6a05cd"
             },
             "vertices": [
               {
@@ -4372,7 +4372,7 @@
             "height": 100,
             "zIndex": 20,
             "connector": "smooth",
-            "id": "0e75a36e-63c8-497c-a77d-0e68611f5d3c",
+            "id": "b9607d06-1510-4a22-9f74-c70564b5dd66",
             "labels": [
               {
                 "position": 0.5,
@@ -4384,10 +4384,10 @@
               }
             ],
             "source": {
-              "cell": "54e32675-a243-4042-a0d5-6fff76dd1444"
+              "cell": "4d224c30-4c3e-486e-971f-eb3fafca5f00"
             },
             "target": {
-              "cell": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c"
+              "cell": "8778e446-8a9d-4998-a8c7-cb28726aa9d4"
             },
             "vertices": [],
             "data": {
@@ -4403,7 +4403,7 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "5b461a15-4eb3-430a-9293-958bdb029656",
+                  "id": "46ab107d-21a9-4f7e-83fc-63629ca1e531",
                   "title": "AMZ-45 · Compromiso de la cadena de suministro tecnológica",
                   "status": "Open",
                   "severity": "Medium",
@@ -4436,7 +4436,7 @@
             "height": 100,
             "zIndex": 21,
             "connector": "smooth",
-            "id": "3e788729-34aa-476c-9b83-28e5e02567da",
+            "id": "d58c103b-f23a-48cc-93b5-edb589433352",
             "labels": [
               {
                 "position": 0.5,
@@ -4448,10 +4448,10 @@
               }
             ],
             "source": {
-              "cell": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c"
+              "cell": "8778e446-8a9d-4998-a8c7-cb28726aa9d4"
             },
             "target": {
-              "cell": "f425ffb2-1f1d-41a0-afcc-106232978213"
+              "cell": "572e5097-1e29-49fe-9883-899c68d7244f"
             },
             "vertices": [],
             "data": {
@@ -4487,7 +4487,7 @@
             "height": 100,
             "zIndex": 22,
             "connector": "smooth",
-            "id": "20936f50-dfcb-4855-a090-8985fd9adf46",
+            "id": "7f3ea722-9006-4b37-9b6d-bae78850e990",
             "labels": [
               {
                 "position": 0.5,
@@ -4499,16 +4499,16 @@
               }
             ],
             "source": {
-              "cell": "378c7463-c8ff-4300-b907-706424257719"
+              "cell": "b0180e92-fceb-4892-baae-eafddf6a05cd"
             },
             "target": {
-              "cell": "f425ffb2-1f1d-41a0-afcc-106232978213"
+              "cell": "572e5097-1e29-49fe-9883-899c68d7244f"
             },
             "vertices": [],
             "data": {
               "type": "tm.Flow",
               "name": "3.11 Acceso remoto del proveedor",
-              "description": "El proveedor ejecuta sobre la infraestructura (supuesto: VPN de Fortinet).",
+              "description": "El proveedor ejecuta sobre la infraestructura por VPN.",
               "outOfScope": false,
               "reasonOutOfScope": "",
               "protocol": "VPN",
@@ -4518,12 +4518,12 @@
               "hasOpenThreats": true,
               "threats": [
                 {
-                  "id": "c8004629-d552-459d-ac46-a69e11047860",
+                  "id": "4cbb27f7-8e5e-4d02-9c05-4d518d6cf66c",
                   "title": "AMZ-16 · Explotación de sistemas mal configurados expuestos a Internet",
                   "status": "Open",
                   "severity": "High",
                   "type": "Elevation of privilege",
-                  "description": "Escenario: El acceso remoto (VPN) está expuesto con una configuración débil y un atacante lo usa para entrar a la red.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Exploit poorly configured or unauthorized information systems exposed to the Internet.\nFuente de amenaza (Tabla D-2): Adversaria – Outsider (externo)\nTendencia: Alta (FT-01; FT-02)\nActividad del proceso: 8.7.7 Mantenimiento de infraestructura – Recibir y ejecutar\nJustificación: Supuesto: el proveedor entra por VPN; el proceso no define requisitos de configuración ni autenticación multifactor.\nObservaciones del diagrama: cruza frontera de confianza Sí; impacto extendido Sí; sin control documentado Sí",
+                  "description": "Escenario: El acceso remoto (VPN) está expuesto con una configuración débil y un atacante lo usa para entrar a la red.\nEvento NIST SP 800-30 Rev.1 (Tabla E-2): Exploit poorly configured or unauthorized information systems exposed to the Internet.\nFuente de amenaza (Tabla D-2): Adversaria – Outsider (externo)\nTendencia: Alta (FT-01; FT-02)\nActividad del proceso: 8.7.7 Mantenimiento de infraestructura – Recibir y ejecutar\nJustificación: El proveedor entra por VPN; el proceso no define requisitos de configuración ni autenticación multifactor para ese acceso.\nObservaciones del diagrama: cruza frontera de confianza Sí; impacto extendido Sí; sin control documentado Sí",
                   "mitigation": "NIST SP 800-53 Rev. 5: CM-6; CM-7; RA-5; SC-7 – Autenticación multifactor en la VPN, perfiles de acceso limitados y revisión de su configuración.",
                   "modelType": "STRIDE",
                   "new": false,
@@ -4551,7 +4551,7 @@
             "height": 100,
             "zIndex": 23,
             "connector": "smooth",
-            "id": "770dfbb7-021f-4ec6-a171-9a9d3536a8cc",
+            "id": "a06e98e1-35d6-486a-9712-d655d9def926",
             "labels": [
               {
                 "position": 0.5,
@@ -4563,10 +4563,10 @@
               }
             ],
             "source": {
-              "cell": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c"
+              "cell": "8778e446-8a9d-4998-a8c7-cb28726aa9d4"
             },
             "target": {
-              "cell": "63ffb40a-7094-436f-8650-85dc69d97a19"
+              "cell": "62e422e6-4167-4f96-a492-2a040f4acea4"
             },
             "vertices": [
               {
@@ -4607,7 +4607,7 @@
             "height": 100,
             "zIndex": 24,
             "connector": "smooth",
-            "id": "c14deb2f-70b8-46f8-a99b-913405567445",
+            "id": "ebb9c0c9-baf5-4dc9-b5f5-f92c1143e57b",
             "labels": [
               {
                 "position": 0.5,
@@ -4619,10 +4619,10 @@
               }
             ],
             "source": {
-              "cell": "378c7463-c8ff-4300-b907-706424257719"
+              "cell": "b0180e92-fceb-4892-baae-eafddf6a05cd"
             },
             "target": {
-              "cell": "0e7ecb84-7cd9-4dfd-9189-4f854f1c023c"
+              "cell": "8778e446-8a9d-4998-a8c7-cb28726aa9d4"
             },
             "vertices": [
               {
@@ -4663,7 +4663,7 @@
             "height": 100,
             "zIndex": 25,
             "connector": "smooth",
-            "id": "de90aaf8-3e92-4f57-aba5-d56b1e5c6388",
+            "id": "49630de6-55a2-4163-b194-cd138462997e",
             "labels": [
               {
                 "position": 0.5,
@@ -4710,7 +4710,7 @@
             "height": 100,
             "zIndex": 26,
             "connector": "smooth",
-            "id": "2e1a0c99-7a49-45bc-9cad-20976614a7bb",
+            "id": "27ec73ed-6662-45e8-9315-060b400cc374",
             "labels": [
               {
                 "position": 0.5,
